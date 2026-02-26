@@ -192,6 +192,19 @@ body {
   display: block;
 }
 
+.photo-orb .profile-img {
+  width: 100%;
+  max-width: 250px;
+  height: auto;
+}
+
+.profile-img {
+  max-width: 250px;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
 .detail-title {
   margin: 0 0 0.7rem;
   font-family: "Chakra Petch", sans-serif;
